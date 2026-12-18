@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniDistillLab · 16 条改写对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 20px 64px;max-width:1070px;background:#f5f6f8;color:#172e3c;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+h1{font-size:clamp(24px,4vw,34px);letter-spacing:-.04em;margin:8px 0}aside{font-size:13px;font-weight:650;letter-spacing:.09em;color:#126a66}
+.summary{max-width:800px;color:#3b5060;margin:10px 0 20px}
+nav{position:sticky;top:0;background:#f5f6f8f7;padding:10px 0;display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;border-bottom:1px solid #dce3e6;font-size:14px}
+label{cursor:pointer;display:flex;gap:4px;align-items:center}input{accent-color:#097669}
+article{margin-top:16px;background:white;border:1px solid #dae2e6;box-shadow:0 2px 5px #17394706;border-radius:12px;overflow:hidden;break-inside:avoid}
+header,footer,section>div{padding:12px 20px}header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid #edf0f3}b{font:700 16px monospace}span,code,small{font-size:13px;color:#59707e}code{margin-left:auto;overflow-wrap:anywhere}
+section{display:grid;grid-template-columns:1fr 1fr}section>div+div{border-left:1px solid #edf0f3}p{white-space:pre-wrap;line-height:1.5;font-size:18px;margin:5px 0 8px;overflow-wrap:anywhere}
+mark{color:inherit;border-radius:3px;background:#ffe4db}div+div mark{background:#c0f1e1}footer{font-size:14px;color:#344b56;background:#f5faf9}strong{margin-right:14px;color:#136c61}
+.review footer{background:#fff6e8}.review strong{color:#99540a}
+body:has(#flag:checked) .ok,body:not(:has(#comment:checked)) footer,body:not(:has(#intent:checked)) code{display:none}
+body:not(:has(#diff:checked)) mark{background:transparent}
+details{margin-top:25px}summary{cursor:pointer}pre{white-space:pre-wrap;line-height:1.6}
+@media(max-width:680px){section{grid-template-columns:1fr}section>div+div{border-top:1px dashed #dae2e6;border-left:0}body{padding:16px 12px}p{font-size:16px}header,footer,section>div{padding:10px 14px}}
+@media print{nav{display:none}body{padding:0;background:white}}
+</style><body><aside>MiniDistillLab &nbsp; / &nbsp; BANKING77 &nbsp; / &nbsp; 0A</aside>
+<h1>16 条客服问题改写对照</h1><div class="summary">训练池前 16 条中，13 条有改动，3 条原样保留。建议复核 6 条。<br>
+左侧浅红标出原文变动，右侧浅绿标出新写法。逐条点评是初审意见，未修改模型输出。可隐藏点评自行判断。意图来自 E1 教师缓存，未放入改写提示。</div>
+<nav><label><input type="checkbox" id="flag">只看待复核（6）</label><label><input type="checkbox" checked id="diff">高亮差异</label><label><input type="checkbox" checked id="comment">逐条点评</label><label><input type="checkbox" id="intent">显示 E1 意图</label></nav>
+<main><article class="ok"><header><b>#00</b>
+    <span>有改动</span>
+    <code>cash_withdrawal_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">I <mark>got</mark> some cash <mark>at</mark> an ATM earlier, but <mark>now</mark> app <mark>is showing that</mark> I withdrew more than I did.<mark>  </mark>Help!</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I <mark>took</mark> some cash <mark>from</mark> an ATM earlier, but <mark>the</mark> app <mark>shows</mark> I withdrew more than I did.<mark> </mark>Help!</p></div></section>
+    <footer><strong>通过</strong>补上 the app，保留了实际取款与应用显示金额不符的矛盾，也保留了求助。E1 标签偏向陌生提现，需单独看待。</footer></article><article class="review"><header><b>#01</b>
+    <span>有改动</span>
+    <code>cash_withdrawal_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en"><mark>Help! </mark>I think someone<mark> has</mark> made a cash withdrawal with my card!</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I think someone made a cash withdrawal with my card!</p></div></section>
+    <footer><strong>复核</strong>保留 I think，未把猜测写成事实，但删掉了明确求助的 Help!。建议保留求助动作，可改写成 Please help. </footer></article><article class="review"><header><b>#02</b>
+    <span>原样保留</span>
+    <code>declined_cash_withdrawal</code></header>
+    <section><div><small>原句</small><p lang="en">I am unable to get cash from the ATM</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I am unable to get cash from the ATM</p></div></section>
+    <footer><strong>复核</strong>意思完整，句末仍缺句号。适合只补标点。</footer></article><article class="review"><header><b>#03</b>
+    <span>有改动</span>
+    <code>declined_cash_withdrawal</code></header>
+    <section><div><small>原句</small><p lang="en">Please double<mark> </mark>check my card - withdrawal was working fine so far, but this morning on the way to work it suddenly got declined!</p></div><div><small>Qwen3-8B 改写</small><p lang="en">Please double<mark>-</mark>check my card - withdrawal was working fine so far, but this morning on the way to work it suddenly got declined!</p></div></section>
+    <footer><strong>复核</strong>改了 double-check 的连字符，后半句 withdrawal was working fine so far 仍不自然。可用 “Withdrawals had been working fine until this morning, when one was declined on my way to work.” 替换后半句。</footer></article><article class="ok"><header><b>#04</b>
+    <span>有改动</span>
+    <code>cash_withdrawal_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">I believe my card has been compromised <mark>as</mark> there&#x27;s a cash withdrawal I don&#x27;t recognize.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I believe my card has been compromised <mark>because</mark> there&#x27;s a cash withdrawal I don&#x27;t recognize.</p></div></section>
+    <footer><strong>通过</strong>because 使因果关系更清楚，保留 I believe 和不认识该笔取款两层信息。</footer></article><article class="review"><header><b>#05</b>
+    <span>有改动</span>
+    <code>declined_cash_withdrawal</code></header>
+    <section><div><small>原句</small><p lang="en">Why is there a charge when I <mark>took out</mark> money?</p></div><div><small>Qwen3-8B 改写</small><p lang="en">Why is there a charge when I <mark>withdrew</mark> money?</p></div></section>
+    <footer><strong>复核</strong>仍在问费用，但时态搭配生硬。可改成 “Why was I charged for withdrawing money?”。E1 缓存为提现失败，原文没有失败信息，不能让该标签改变改写。</footer></article><article class="ok"><header><b>#06</b>
+    <span>原样保留</span>
+    <code>direct_debit_payment_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">I may need to dispute a Direct Debit payment.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I may need to dispute a Direct Debit payment.</p></div></section>
+    <footer><strong>通过</strong>原句清晰，保留 may 很重要。直接保留比凭空断言这笔扣款有争议更合适。</footer></article><article class="review"><header><b>#07</b>
+    <span>原样保留</span>
+    <code>cash_withdrawal_charge</code></header>
+    <section><div><small>原句</small><p lang="en">Why are you charging me for ATM withdrawal? It has always been free before.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">Why are you charging me for ATM withdrawal? It has always been free before.</p></div></section>
+    <footer><strong>复核</strong>原样保留了两个问题背景。建议补冠词并去掉 always 与 before 的重复，例如 “Why are you charging me for an ATM withdrawal? It used to be free.”</footer></article><article class="ok"><header><b>#08</b>
+    <span>有改动</span>
+    <code>wrong_amount_of_cash_received</code></header>
+    <section><div><small>原句</small><p lang="en">I did not <mark>get</mark> the <mark>right</mark> amount of cash from the ATM.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I did not <mark>receive</mark> the <mark>correct</mark> amount of cash from the ATM.</p></div></section>
+    <footer><strong>通过</strong>保留了金额不对的含义，没有擅自判断是多给还是少给。措辞更正式，但原句也已清楚。</footer></article><article class="ok"><header><b>#09</b>
+    <span>有改动</span>
+    <code>card_payment_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">There are some card payments <mark>that </mark>I haven&#x27;t <mark>done</mark> myself. <mark>What is</mark> going on with my card and does <mark>somebody</mark> else have access to <mark>my card</mark>?</p></div><div><small>Qwen3-8B 改写</small><p lang="en">There are some card payments I haven&#x27;t <mark>made</mark> myself. <mark>What&#x27;s</mark> going on with my card<mark>,</mark> and does <mark>someone</mark> else have access to <mark>it</mark>?</p></div></section>
+    <footer><strong>通过</strong>修正 make payments 的搭配，去掉重复的 my card，保留两问，没有断言他人确实取得了访问权。</footer></article><article class="ok"><header><b>#10</b>
+    <span>有改动</span>
+    <code>card_payment_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">I do not <mark>recognise</mark> the card payment.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I do not <mark>recognize</mark> the card payment.</p></div></section>
+    <footer><strong>通过</strong>只把英式 recognise 换成美式 recognize。两种拼法都正确，建议以后保留原拼写，不把这种变化算成质量提升。</footer></article><article class="ok"><header><b>#11</b>
+    <span>有改动</span>
+    <code>cash_withdrawal_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">I see cash withdrawal activity in the app that <mark>is not</mark> mine.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I see cash withdrawal activity in the app that <mark>isn&#x27;t</mark> mine.</p></div></section>
+    <footer><strong>通过</strong>仅把 is not 缩写成 isn’t。含义保留，精简收益有限。</footer></article><article class="ok"><header><b>#12</b>
+    <span>有改动</span>
+    <code>wrong_amount_of_cash_received</code></header>
+    <section><div><small>原句</small><p lang="en"><mark>how</mark> <mark>come</mark> <mark>when i asked for 100 it</mark> only <mark>gave me</mark> 20.00 in the app</p></div><div><small>Qwen3-8B 改写</small><p lang="en"><mark>Why</mark> <mark>did</mark> <mark>I</mark> only <mark>get</mark> 20.00 in the app<mark> when I asked for 100?</mark></p></div></section>
+    <footer><strong>通过</strong>申请 100，得到 20.00。虽然金额顺序互换，角色仍正确。保留了应用这一线索，没有自行补上币种或 ATM。</footer></article><article class="review"><header><b>#13</b>
+    <span>有改动</span>
+    <code>direct_debit_payment_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">Who <mark>do</mark> I contact if there is a direct debit <mark>that </mark>I did not create.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">Who <mark>should</mark> I contact if there is a direct debit I did not create.</p></div></section>
+    <footer><strong>复核</strong>保留了 if 条件和否定，疑问句仍以句号结尾。建议将末尾改成问号。</footer></article><article class="ok"><header><b>#14</b>
+    <span>有改动</span>
+    <code>wrong_amount_of_cash_received</code></header>
+    <section><div><small>原句</small><p lang="en">I was only given $20 after trying to withdraw $100</p></div><div><small>Qwen3-8B 改写</small><p lang="en">I was only given $20 after trying to withdraw $100<mark>.</mark></p></div></section>
+    <footer><strong>通过</strong>只补句号即可。尝试取出 $100、实际拿到 $20，两笔金额和角色均保留。</footer></article><article class="ok"><header><b>#15</b>
+    <span>有改动</span>
+    <code>card_payment_not_recognised</code></header>
+    <section><div><small>原句</small><p lang="en">There&#x27;s a payment <mark>with</mark> my card that I definitely didn&#x27;t <mark>create</mark>. I don&#x27;t know anyone by that name.</p></div><div><small>Qwen3-8B 改写</small><p lang="en">There&#x27;s a payment <mark>on</mark> my card that I definitely didn&#x27;t <mark>make</mark>. I don&#x27;t know anyone by that name.</p></div></section>
+    <footer><strong>通过</strong>把不自然的 create a payment 改为 make a payment，保留 definitely 和不认识该姓名的陈述。</footer></article></main>
+<details><summary>查看本轮提示词和生成设置</summary><pre>Rewrite the customer&#x27;s message in clear, natural, concise English.
+Keep the customer&#x27;s point of view. Fix spelling, grammar, punctuation and awkward
+phrasing. Remove only redundant words. If already clear and correct, keep it.
+Preserve every fact, request, question, negation, uncertainty and time reference.
+Keep amounts and currencies exactly as written and attached to the same actions.
+Leave ambiguous details ambiguous. Never infer missing facts or explain the issue.
+Return only the rewritten message. No answer, advice, quotes, labels or commentary.
+
+Customer message:
+[原句]</pre>
+Qwen3-8B NF4 · 关闭思考 · 贪心解码 · 每批 4 条 · 最多 128 个新 token<br>
+使用 E1 训练池的原始索引 0–15。每条只生成一次，未使用开发集或测试集评估。</details></body></html>

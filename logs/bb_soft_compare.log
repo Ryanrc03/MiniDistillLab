@@ -1,0 +1,38 @@
+5 JS nats 0.0239810288110838 one-hot 183 top ties 14 train 99.22846276999553 acc 0.80625 F1 0.8018329131476443
+correct by class [20 14 16  9 17 15 18 20]
+vs runs_blackbox/bb_hard
+dev B-A -4.38 pp, paired bootstrap 95% [-8.75, 0.00] pp
+B wins 5 A wins 12 same prediction 137
+first changed indices [8, 13, 23, 35, 54, 58, 68, 72, 73, 79, 87, 88, 96, 103, 110, 128, 136, 146, 148, 155]
+vs runs/t8_s06_256_soft_11
+dev B-A -1.88 pp, paired bootstrap 95% [-5.62, 1.88] pp
+B wins 4 A wins 7 same prediction 146
+first changed indices [12, 13, 22, 23, 36, 54, 58, 66, 68, 103, 136, 148, 155, 156]
+10 JS nats 0.01409168336489755 one-hot 172 top ties 6 train 101.84123192802508 acc 0.825 F1 0.8252402240075977
+correct by class [20 14 16 14 18 14 16 20]
+vs runs_blackbox/bb_hard
+dev B-A -2.50 pp, paired bootstrap 95% [-6.25, 1.25] pp
+B wins 3 A wins 7 same prediction 145
+first changed indices [8, 22, 35, 54, 68, 72, 73, 79, 87, 88, 96, 110, 136, 148, 156]
+vs runs/t8_s06_256_soft_11
+dev B-A 0.00 pp, paired bootstrap 95% [-3.13, 3.12] pp
+B wins 4 A wins 4 same prediction 149
+first changed indices [12, 36, 66, 68, 128, 136, 146, 148, 156, 158, 159]
+vs runs_blackbox/bb_soft_5
+dev B-A 1.88 pp, paired bootstrap 95% [-1.25, 5.00] pp
+B wins 6 A wins 3 same prediction 149
+first changed indices [13, 22, 23, 54, 58, 103, 128, 146, 155, 158, 159]
+20 JS nats 0.008709091387002394 one-hot 162 top ties 5 train 102.06299304503045 acc 0.825 F1 0.8249253998821044
+correct by class [20 15 17 13 18 15 14 20]
+vs runs_blackbox/bb_hard
+dev B-A -2.50 pp, paired bootstrap 95% [-6.88, 1.88] pp
+B wins 5 A wins 9 same prediction 139
+first changed indices [8, 12, 22, 30, 35, 36, 66, 72, 73, 79, 87, 88, 96, 103, 110, 128, 136, 146, 148, 158]
+vs runs/t8_s06_256_soft_11
+dev B-A 0.00 pp, paired bootstrap 95% [-1.88, 1.88] pp
+B wins 1 A wins 1 same prediction 155
+first changed indices [30, 54, 103, 136, 148]
+vs runs_blackbox/bb_soft_10
+dev B-A 0.00 pp, paired bootstrap 95% [-3.12, 3.13] pp
+B wins 4 A wins 4 same prediction 148
+first changed indices [12, 30, 36, 54, 66, 68, 103, 128, 146, 156, 158, 159]

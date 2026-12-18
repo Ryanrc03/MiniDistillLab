@@ -1,0 +1,136 @@
+{
+  "mode": "cache",
+  "model": "Qwen/Qwen3-4B",
+  "out": "runs/t4",
+  "teacher": null,
+  "adapter": null,
+  "quant": true,
+  "kind": "hard",
+  "n": 256,
+  "steps": 64,
+  "seed": 11,
+  "micro": 2,
+  "eval_bs": 4,
+  "smoke": false,
+  "no_checkpoint": false,
+  "cpu": false,
+  "device": "cuda",
+  "sha": "2d107746c08940c20cc2fa5cf24ab845630cd2c5c711e732731e7c65400c1712",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "free_start_GiB": 10.9794921875,
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "load_seconds": 146.32992268300222,
+  "dev": {
+    "acc": 0.6875,
+    "macro_f1": 0.6708075076286163,
+    "counts": [
+      18,
+      18,
+      18,
+      27,
+      19,
+      12,
+      2,
+      46
+    ],
+    "confusion": [
+      [
+        16,
+        3,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      [
+        1,
+        1,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        15,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        4,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        18
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ]
+  },
+  "eval_seconds": 11.538838459000544,
+  "eval_ms_per_example": 72.1177403687534,
+  "label_seconds": 68.77819866299978,
+  "pool_histogram": [
+    98,
+    121,
+    110,
+    170,
+    136,
+    86,
+    42,
+    261
+  ],
+  "peak_allocated_GiB": 3.746215343475342,
+  "peak_reserved_GiB": 3.810546875,
+  "total_seconds": 226.8361138120017
+}

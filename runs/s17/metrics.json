@@ -1,0 +1,125 @@
+{
+  "mode": "dev",
+  "model": "Qwen/Qwen3-1.7B",
+  "out": "runs/s17",
+  "teacher": null,
+  "adapter": null,
+  "quant": false,
+  "kind": "hard",
+  "n": 256,
+  "steps": 64,
+  "seed": 11,
+  "micro": 2,
+  "eval_bs": 4,
+  "smoke": false,
+  "no_checkpoint": false,
+  "cpu": false,
+  "device": "cuda",
+  "sha": "2d107746c08940c20cc2fa5cf24ab845630cd2c5c711e732731e7c65400c1712",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "free_start_GiB": 10.9794921875,
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "load_seconds": 229.23545381499935,
+  "dev": {
+    "acc": 0.375,
+    "macro_f1": 0.34094551282051283,
+    "counts": [
+      6,
+      0,
+      0,
+      22,
+      0,
+      10,
+      12,
+      110
+    ],
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        19
+      ],
+      [
+        0,
+        0,
+        0,
+        14,
+        0,
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        18
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        10,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ]
+  },
+  "eval_seconds": 17.10091145900151,
+  "eval_ms_per_example": 106.88069661875943,
+  "peak_allocated_GiB": 3.785400390625,
+  "peak_reserved_GiB": 3.79296875,
+  "total_seconds": 248.3825979969988
+}

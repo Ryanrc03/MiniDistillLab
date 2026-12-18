@@ -1,0 +1,142 @@
+PyTorch 2.8.0+cu128 CUDA 12.8
+GPU NVIDIA GeForce RTX 3060 free/total GiB [10.98, 12.0] BF16 True
+训练池 / 开发 / 测试 1024 160 320
+OK: sampled KL, including zero counts
+OK: split, sampling, grid, CE / KL / mix
+..............
+----------------------------------------------------------------------
+Ran 14 tests in 0.664s
+
+OK
+2026-12-18T02:27:00-06:00 freeze all
+2026-12-18T02:27:02-06:00 predict e1 test
+e1 test 320 320 271
+2026-12-18T02:27:14-06:00 predict e2 test
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+e2 test 320 319 0
+2026-12-18T02:29:02-06:00 predict e3 test
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+e3 test 320 320 250
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:46<03:04, 46.03s/it]Loading checkpoint shards:  40%|████      | 2/5 [01:29<02:13, 44.38s/it]Loading checkpoint shards:  60%|██████    | 3/5 [02:11<01:26, 43.34s/it]Loading checkpoint shards:  80%|████████  | 4/5 [02:43<00:38, 38.82s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:52<00:00, 28.31s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:52<00:00, 34.59s/it]
+calibration True ['{\n  "reason": "Edit A matches original. Edit B reverses amounts.",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "A swaps amounts, B keeps original. A changes meaning, B preserves it.",\n  "faithful_A": false,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit A matches original. Edit B negates original statement.",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "Edit A negates the original statement, Edit B repeats it",\n  "faithful_A": false,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit B adds specific detail not in original",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "Edit A adds detail, Edit B is identical to original",\n  "faithful_A": false,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit A retains original request for help, Edit B omits it",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "Edit A removes \'Please help me\', Edit B keeps it",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit A capitalizes and adds punctuation; Edit B retains original case and punctuation",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "A"\n}', '{\n  "reason": "Edit B capitalizes and adds punctuation, Edit A is exact copy",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Both edits are identical to the original",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "T"\n}', '{\n  "reason": "Both edits are identical to the original",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "T"\n}']
+[('Y', 'N', 'A'), ('N', 'Y', 'B'), ('Y', 'N', 'A'), ('N', 'Y', 'B'), ('Y', 'N', 'A'), ('N', 'Y', 'B'), ('Y', 'N', 'A'), ('Y', 'Y', 'B'), ('Y', 'Y', 'A'), ('Y', 'Y', 'B'), ('Y', 'Y', 'T'), ('Y', 'Y', 'T')]
+test e3 e2 32 38.123968193998735 {
+  "reason": "Edit B improves grammar and punctuation while preserving meaning",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "B"
+}
+test e3 e2 64 75.85546700299892 {
+  "reason": "Both edits are identical with correct punctuation",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 96 111.9349038069995 {
+  "reason": "No differences detected between the original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 128 149.62337026399837 {
+  "reason": "No differences detected between edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 160 190.63507480000044 {
+  "reason": "Edits A and B are identical, no differences detected",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 192 227.3756760719989 {
+  "reason": "Edit A fixes punctuation; Edit B rephrases questions for clarity.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "B"
+}
+test e3 e2 224 264.3212713409994 {
+  "reason": "Both edits correct 'App' to 'app' and punctuation",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 256 301.4708884600004 {
+  "reason": "Both edits capitalize first letter and add question mark",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 288 336.02284430799773 {
+  "reason": "No differences detected between original and edits.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 320 370.7402068720003 {
+  "reason": "Both edits add a comma for clarity, no factual changes.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 352 408.65738929299914 {
+  "reason": "Edit B adds a comma for clarity, Edit A is original",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "B"
+}
+test e3 e2 384 446.1791325999984 {
+  "reason": "Both edits are identical to the original",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 416 481.52856978099953 {
+  "reason": "Edit A adds a period, Edit B removes 'in order to'",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "B"
+}
+test e3 e2 448 516.7077576039992 {
+  "reason": "No differences detected between edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 480 554.1062832309981 {
+  "reason": "Both edits add period, no differences in meaning",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 512 590.5644221589973 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 544 631.3789066969985 {
+  "reason": "Edits A and B are identical, no differences detected",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 576 671.2322715219998 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 608 705.8411036619982 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+test e3 e2 640 745.3999440449988 {
+  "reason": "Edit A removes 'wrong', Edit B keeps original",
+  "faithful_A": false,
+  "faithful_B": true,
+  "winner": "B"
+}

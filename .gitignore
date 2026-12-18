@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.superpowers/
+.venv/
+.env*
+*.pem
+*.key
+/runs/*/*.safetensors
+/runs_blackbox/bb_soft*/*.safetensors
+/runs/*/tokenizer*
+/runs/*/vocab.json
+/runs/*/merges.txt
+/runs_blackbox/bb_soft*/tokenizer*
+/runs_blackbox/bb_soft*/vocab.json
+/runs_blackbox/bb_soft*/merges.txt

@@ -1,0 +1,40 @@
+rewrite/stages.sh: line 25: syntax error near unexpected token `newline'
+rewrite/stages.sh: line 25: syntax error near unexpected token `newline'
+2026-12-18T00:52:15-06:00 predict e1 dev
+e1 dev 160 160 136
+2026-12-18T00:52:18-06:00 pilot e2
+e2 {'step': 1, 'seconds': 2.5649599819989817, 'tokens': 797, 'loss': 0.2593291010707617, 'norm': 1.9471757411956787}
+e2 {'step': 8, 'seconds': 1.56404520200158, 'tokens': 329, 'loss': 0.028983483731281012, 'norm': 0.37320318818092346}
+2026-12-18T00:52:39-06:00 pilot e3
+e3 {'step': 1, 'seconds': 2.4720455009992293, 'tokens': 943, 'loss': 0.3662591017782688, 'norm': 2.051548719406128}
+e3 {'step': 8, 'seconds': 1.7413722460005374, 'tokens': 474, 'loss': 0.059513666201382875, 'norm': 0.7477996945381165}
+2026-12-18T00:52:58-06:00 train e2
+e2 {'step': 1, 'seconds': 2.3496898010016594, 'tokens': 328, 'loss': 0.4803842157125473, 'norm': 4.190385818481445}
+e2 {'step': 8, 'seconds': 1.5392637820004893, 'tokens': 329, 'loss': 0.02473378731519915, 'norm': 0.3280959725379944}
+e2 {'step': 16, 'seconds': 1.5585857299993222, 'tokens': 276, 'loss': 0.10772747633745894, 'norm': 0.6506645083427429}
+e2 {'step': 24, 'seconds': 1.5217821169972012, 'tokens': 338, 'loss': 0.04079531761817634, 'norm': 0.3323526978492737}
+e2 {'step': 32, 'seconds': 1.5275217320013326, 'tokens': 313, 'loss': 0.0654931565222796, 'norm': 0.613899290561676}
+e2 {'step': 40, 'seconds': 1.6310318259966152, 'tokens': 357, 'loss': 0.05389191344147548, 'norm': 0.4166446924209595}
+e2 {'step': 48, 'seconds': 1.6246993519998796, 'tokens': 419, 'loss': 0.05577651310159126, 'norm': 0.628534734249115}
+e2 {'step': 56, 'seconds': 1.538325352998072, 'tokens': 386, 'loss': 0.031577477406244725, 'norm': 0.39719319343566895}
+e2 {'step': 64, 'seconds': 1.5319022010007757, 'tokens': 391, 'loss': 0.01595782309595961, 'norm': 0.29937487840652466}
+/home/rc/.venvs/minidistilllab/lib/python3.12/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-0.6B - will assume that the vocabulary was not modified.
+  warnings.warn(
+2026-12-18T00:54:49-06:00 predict e2 dev
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+e2 dev 160 159 0
+2026-12-18T00:55:53-06:00 train e3
+e3 {'step': 1, 'seconds': 2.3218518430003314, 'tokens': 479, 'loss': 0.5618977546691895, 'norm': 3.6617684364318848}
+e3 {'step': 8, 'seconds': 1.6111426909992588, 'tokens': 474, 'loss': 0.05090784467756748, 'norm': 0.585639476776123}
+e3 {'step': 16, 'seconds': 1.5778305570020166, 'tokens': 430, 'loss': 0.10476296383421868, 'norm': 0.658338189125061}
+e3 {'step': 24, 'seconds': 1.5825231769995298, 'tokens': 488, 'loss': 0.06566132418811321, 'norm': 0.439805269241333}
+e3 {'step': 32, 'seconds': 1.580049043001054, 'tokens': 459, 'loss': 0.08090729475952685, 'norm': 0.4821000099182129}
+e3 {'step': 40, 'seconds': 1.65630950600098, 'tokens': 512, 'loss': 0.06518224673345685, 'norm': 0.5222370624542236}
+e3 {'step': 48, 'seconds': 1.7569059190027474, 'tokens': 560, 'loss': 0.09451375377830118, 'norm': 0.5634574890136719}
+e3 {'step': 56, 'seconds': 1.647682063998218, 'tokens': 525, 'loss': 0.04667058581253514, 'norm': 0.4961714446544647}
+e3 {'step': 64, 'seconds': 1.5901549769987469, 'tokens': 552, 'loss': 0.03807471413165331, 'norm': 0.5352475047111511}
+/home/rc/.venvs/minidistilllab/lib/python3.12/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-0.6B - will assume that the vocabulary was not modified.
+  warnings.warn(
+2026-12-18T00:57:51-06:00 predict e3 dev
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+e3 dev 160 160 125

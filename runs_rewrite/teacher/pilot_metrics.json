@@ -1,0 +1,21 @@
+{
+  "stage": "0A",
+  "status": "preview",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "quant": "NF4",
+  "sha": "2d107746c08940c20cc2fa5cf24ab845630cd2c5c711e732731e7c65400c1712",
+  "label_source": "runs_blackbox/teacher",
+  "rules": "Rewrite the customer's message in clear, natural, concise English.\nKeep the customer's point of view. Fix spelling, grammar, punctuation and awkward\nphrasing. Remove only redundant words. If already clear and correct, keep it.\nPreserve every fact, request, question, negation, uncertainty and time reference.\nKeep amounts and currencies exactly as written and attached to the same actions.\nLeave ambiguous details ambiguous. Never infer missing facts or explain the issue.\nReturn only the rewritten message. No answer, advice, quotes, labels or commentary.\n\nCustomer message:\n",
+  "rules_sha256": "07b8b4ba1483c0a7678ed03e82c4cbdc9a2c489d927d9a44d15ae3f500ac7dcd",
+  "batch_size": 4,
+  "max_new_tokens": 128,
+  "do_sample": false,
+  "enable_thinking": false,
+  "queries": 16,
+  "load_seconds": 407.8359079849979,
+  "generation_seconds": 18.15798038199864,
+  "input_tokens": 2270,
+  "output_tokens": 278,
+  "peak_reserved_GiB": 6.16015625
+}

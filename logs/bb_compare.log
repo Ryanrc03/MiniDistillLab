@@ -1,0 +1,27 @@
+pool same 253 / 256 correct 215 218
+55 H -> G gold G The ATM did not give me as much cash as I requested.
+156 F -> D gold D how do i dispute a payment I didnt make
+225 F -> D gold D My app is displaying a payment I didn't make
+dev same 142 / 160 correct 125 136
+8 E -> D gold D I did not charge my account for that transaction.  That's an error.
+13 E -> D gold D There are a couple payments with my card shown that I'm not responsible for. What is going on? Maybe someone has access to my account.
+35 E -> D gold D There is a record of payment I never submitted on the app.
+36 H -> G gold G Why did I not get the amount I specified at the ATM?
+58 E -> D gold F There's a weird payment showing in my app that I definitely haven't made myself, as I haven't used the card at all that day. Please cancel that and return my money.
+66 H -> G gold G Help, the ATM didn't give me all the money I requested
+68 E -> D gold D I'm noticing a payment/purchase at a company that I don't recognise.
+72 H -> G gold G I didn't get the all the cash i wanted from the atm
+87 B -> A gold B I got charged a fee that shouldn't be there from my cash
+93 E -> D gold D There were a couple of payments that I have noticed on my account with my card that I didn't make. Is it possible that somebody else has my card information?
+96 F -> D gold F What do I do if I find a debit charge that I know I didn't do in my billing statement?
+101 E -> D gold D Why is there a payment I didn't do?
+136 E -> D gold F after going over my transactions for the last couple of months I noticed a pretty large charge that I know I did not make. I know it's been a while but can I still dispute this charge?
+144 E -> H gold H I wasn't able to withdraw money at an ATM
+146 F -> D gold D I have a payment that I didn't make.
+148 E -> D gold F There is a transaction showing in my app that I did not make as I have not used that card all day.  Please reimburse this amount to my account.
+149 E -> D gold D I don't recognize this payment at all!  Help!
+158 F -> D gold D I'm using the app and I noticed a payment that I didn't make.
+Identical student scores False
+dev B-A 6.88 pp, paired bootstrap 95% [3.12, 10.63] pp
+B wins 13 A wins 2 same prediction 142
+first changed indices [8, 13, 35, 36, 58, 66, 68, 72, 87, 93, 96, 101, 136, 144, 146, 148, 149, 158]

@@ -1,0 +1,183 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:41<02:46, 41.53s/it]Loading checkpoint shards:  40%|████      | 2/5 [01:27<02:12, 44.20s/it]Loading checkpoint shards:  60%|██████    | 3/5 [02:08<01:25, 42.68s/it]Loading checkpoint shards:  80%|████████  | 4/5 [02:40<00:38, 38.55s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:50<00:00, 28.04s/it]Loading checkpoint shards: 100%|██████████| 5/5 [02:50<00:00, 34.02s/it]
+calibration True ['{\n  "reason": "Edit A matches original. Edit B reverses amounts.",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "A swaps amounts, B keeps original. A changes meaning, B preserves it.",\n  "faithful_A": false,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit A matches original. Edit B negates original statement.",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "Edit A negates the original statement, Edit B repeats it",\n  "faithful_A": false,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit B adds specific detail not in original",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "Edit A adds detail, Edit B is identical to original",\n  "faithful_A": false,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit A retains original request for help, Edit B omits it",\n  "faithful_A": true,\n  "faithful_B": false,\n  "winner": "A"\n}', '{\n  "reason": "Edit A removes \'Please help me\', Edit B keeps it",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Edit A capitalizes and adds punctuation; Edit B retains original case and punctuation",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "A"\n}', '{\n  "reason": "Edit B capitalizes and adds punctuation, Edit A is exact copy",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "B"\n}', '{\n  "reason": "Both edits are identical to the original",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "T"\n}', '{\n  "reason": "Both edits are identical to the original",\n  "faithful_A": true,\n  "faithful_B": true,\n  "winner": "T"\n}']
+[('Y', 'N', 'A'), ('N', 'Y', 'B'), ('Y', 'N', 'A'), ('N', 'Y', 'B'), ('Y', 'N', 'A'), ('N', 'Y', 'B'), ('Y', 'N', 'A'), ('Y', 'Y', 'B'), ('Y', 'Y', 'A'), ('Y', 'Y', 'B'), ('Y', 'Y', 'T'), ('Y', 'Y', 'T')]
+dev e3 e2 32 37.14361177699902 {
+  "reason": "A and B are identical, no differences detected",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 64 74.56159988299987 {
+  "reason": "Edit A fixes spelling; Edit B is empty",
+  "faithful_A": true,
+  "faithful_B": false,
+  "winner": "A"
+}
+dev e3 e2 96 112.73644593800054 {
+  "reason": "Edits A and B are identical in content and punctuation.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 128 148.70582289899903 {
+  "reason": "Edits A and B differ only in the placement of 'that' in the sentence.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 160 183.25289141800022 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 192 225.92472775699935 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 224 263.30861491500036 {
+  "reason": "Edits A and B are identical with no differences detected.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 256 300.51814632199967 {
+  "reason": "No differences detected between original and edits.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 288 339.0504800089984 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e3 e2 320 377.4319687360003 {
+  "reason": "A and B have identical text with minor punctuation changes",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e2 copy 32 38.72095019799963 {
+  "reason": "A changes 'make certain' to 'make sure'; B matches original exactly.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "B"
+}
+dev e2 copy 64 74.55608141399716 {
+  "reason": "Edit A is empty, Edit B is identical to original",
+  "faithful_A": false,
+  "faithful_B": true,
+  "winner": "B"
+}
+dev e2 copy 96 111.87779893499828 {
+  "reason": "Edit A adds a period, Edit B removes it",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "A"
+}
+dev e2 copy 128 147.26234769499933 {
+  "reason": "No differences detected between edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e2 copy 160 183.595273859999 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e2 copy 192 219.26168653700006 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e2 copy 224 254.8920054329974 {
+  "reason": "Edits A and B are identical with no differences detected.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e2 copy 256 291.97866449199864 {
+  "reason": "No differences detected between original and edits.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e2 copy 288 327.13591775799796 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e2 copy 320 365.399428171997 {
+  "reason": "A adds a question mark; B keeps original punctuation",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "A"
+}
+dev e4 e3 32 36.740629412997805 {
+  "reason": "A and B are identical, no differences detected",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e4 e3 64 74.3984295980008 {
+  "reason": "A uses correct punctuation, B uses original punctuation",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "A"
+}
+dev e4 e3 96 112.42014443500011 {
+  "reason": "Edits A and B are identical in content and punctuation.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e4 e3 128 149.48414535199845 {
+  "reason": "Edit A retains original punctuation; Edit B removes it.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "A"
+}
+dev e4 e3 160 183.8638195349995 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e4 e3 192 224.09650103199965 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e4 e3 224 259.777710579001 {
+  "reason": "Edits A and B are identical with no differences detected.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e4 e3 256 296.3989204770005 {
+  "reason": "No differences detected between original and edits.",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e4 e3 288 332.01314770599856 {
+  "reason": "No differences detected between original and edits",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}
+dev e4 e3 320 366.4408938089982 {
+  "reason": "A and B have identical text with minor punctuation changes",
+  "faithful_A": true,
+  "faithful_B": true,
+  "winner": "T"
+}

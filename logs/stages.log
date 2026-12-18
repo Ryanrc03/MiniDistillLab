@@ -1,0 +1,308 @@
+Thu Dec 17 12:02:40 2026 启动 s06
+s06 正确 20 F1 0.028 最多混淆 A H 20 总秒 3.5 显存 1.41 预测分布 [0, 0, 0, 0, 0, 0, 0, 160]
+s06 dev Acc 12.50% F1 2.78%
+Thu Dec 17 12:04:50 2026 启动 s17
+s17 正确 60 F1 0.341 最多混淆 B H 20 总秒 248.4 显存 3.79 预测分布 [6, 0, 0, 22, 0, 10, 12, 110]
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+Thu Dec 17 12:12:42 2026 启动 t8
+t8 正确 137 F1 0.856 最多混淆 G H 5 总秒 777.8 显存 6.16 预测分布 [22, 16, 18, 20, 22, 21, 13, 28]
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t8 dev Acc 85.62% F1 85.61%
+Thu Dec 17 12:26:44 2026 启动 t4
+t4 正确 110 F1 0.671 最多混淆 G H 18 总秒 226.8 显存 3.81 预测分布 [18, 18, 18, 27, 19, 12, 2, 46]
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+教师256标签分歧 75
+Thu Dec 17 12:30:48 2026 启动 pilot_t8_s06_256_hard_11
+pilot_t8_s06_256_hard_11 正确 22 F1 0.051 最多混淆 A H 20 总秒 19.0 显存 1.46 预测分布 [0, 0, 0, 0, 0, 2, 0, 158]
+dev B-A 1.25 pp, paired bootstrap 95% [0.00, 3.12] pp
+B wins 2 A wins 0 same prediction 158
+first changed indices [48, 139]
+改对 I have an unknown direct debit payment on my account H → F 真值 F
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+Thu Dec 17 12:31:11 2026 启动 pilot_t8_s17_256_hard_11
+pilot_t8_s17_256_hard_11 正确 79 F1 0.464 最多混淆 C B 19 总秒 24.4 显存 3.86 预测分布 [18, 75, 0, 0, 25, 10, 13, 19]
+dev B-A 11.88 pp, paired bootstrap 95% [6.25, 17.50] pp
+B wins 38 A wins 19 same prediction 46
+first changed indices [0, 2, 3, 5, 6, 7, 8, 9, 12, 13, 14, 15, 17, 19, 20, 22, 24, 25, 26, 27]
+改对 Why was I charged for getting cash? H → B 真值 B
+改错 I did not charge my account for that transaction.  That's an error. D → B 真值 D
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+s06 estimated minutes per run 1.78 peak reserved GiB 1.45703125
+s17 estimated minutes per run 1.82 peak reserved GiB 3.857421875
+lean 10 runs, 0.30 h + 30% buffer = 0.39 h
+core 13 runs, 0.39 h + 30% buffer = 0.50 h
+repeat 6 runs, 0.18 h + 30% buffer = 0.23 h
+dense 6 runs, 0.18 h + 30% buffer = 0.23 h
+Thu Dec 17 12:31:43 2026 启动 t8_s06_256_hard_11
+t8_s06_256_hard_11 正确 125 F1 0.783 最多混淆 D E 9 总秒 110.5 显存 1.46 预测分布 [22, 14, 17, 9, 40, 17, 15, 26]
+dev B-A 65.62 pp, paired bootstrap 95% [59.38, 71.25] pp
+B wins 106 A wins 1 same prediction 26
+first changed indices [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+改对 Why was I charged for getting cash? H → B 真值 B
+改错 I wasn't able to withdraw money at an ATM H → E 真值 H
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+Thu Dec 17 12:33:42 2026 启动 t8_s06_256_soft_11
+t8_s06_256_soft_11 正确 132 F1 0.825 最多混淆 D F 7 总秒 105.0 显存 1.46 预测分布 [22, 14, 17, 17, 21, 24, 15, 30]
+dev B-A 4.38 pp, paired bootstrap 95% [0.62, 8.12] pp
+B wins 9 A wins 2 same prediction 140
+first changed indices [8, 12, 13, 22, 35, 54, 58, 68, 73, 79, 88, 93, 101, 110, 128, 136, 144, 148, 149, 159]
+改对 There are a couple payments with my card shown that I'm not responsible for. What is going on? Maybe someone has access to my account. E → D 真值 D
+改错 There are funds showing in my app that I did not receive. E → F 真值 E
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+Thu Dec 17 12:35:35 2026 启动 t8_s06_256_mix_11
+t8_s06_256_mix_11 正确 129 F1 0.806 最多混淆 D F 8 总秒 105.8 显存 1.46 预测分布 [23, 14, 17, 13, 29, 24, 15, 25]
+dev B-A 2.50 pp, paired bootstrap 95% [-1.25, 6.25] pp
+B wins 7 A wins 3 same prediction 144
+first changed indices [8, 13, 30, 35, 58, 68, 73, 87, 93, 101, 103, 110, 128, 144, 149, 159]
+改对 There are a couple payments with my card shown that I'm not responsible for. What is going on? Maybe someone has access to my account. E → D 真值 D
+改错 There are funds showing in my app that I did not receive. E → F 真值 E
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+Thu Dec 17 12:37:29 2026 启动 ref_s06_256_gold_11
+ref_s06_256_gold_11 正确 141 F1 0.884 最多混淆 F D 4 总秒 111.9 显存 1.46 预测分布 [21, 18, 17, 24, 28, 16, 20, 16]
+dev B-A 10.00 pp, paired bootstrap 95% [5.00, 15.00] pp
+B wins 21 A wins 5 same prediction 129
+first changed indices [8, 12, 13, 22, 28, 30, 32, 35, 36, 54, 58, 62, 66, 68, 72, 80, 88, 93, 94, 97]
+改对 I did not charge my account for that transaction.  That's an error. E → D 真值 D
+改错 I just saw some charges on my card from the past days that I dont recognize, I need to freeze the card asap! Will I be able to get my money back? D → F 真值 D
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+Thu Dec 17 12:39:29 2026 启动 t8_s06_64_hard_11
+t8_s06_64_hard_11 正确 116 F1 0.718 最多混淆 B H 9 总秒 105.3 显存 1.46 预测分布 [20, 6, 17, 21, 28, 17, 13, 38]
+dev B-A 60.00 pp, paired bootstrap 95% [53.75, 65.63] pp
+B wins 96 A wins 0 same prediction 38
+first changed indices [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+改对 Weird Direct Debit payment H → F 真值 F
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+Thu Dec 17 12:41:24 2026 启动 t8_s06_64_soft_11
+t8_s06_64_soft_11 正确 134 F1 0.837 最多混淆 F D 7 总秒 105.5 显存 1.46 预测分布 [23, 14, 18, 29, 21, 12, 14, 29]
+dev B-A 11.25 pp, paired bootstrap 95% [6.25, 16.88] pp
+B wins 21 A wins 3 same prediction 134
+first changed indices [0, 2, 5, 22, 27, 38, 56, 60, 66, 68, 76, 84, 86, 87, 88, 97, 110, 112, 121, 132]
+改对 Why was I charged for getting cash? H → B 真值 B
+改错 There is a debit paymet that I don't recognize. F → D 真值 F
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+Thu Dec 17 12:43:19 2026 启动 t8_s06_64_mix_11
+t8_s06_64_mix_11 正确 128 F1 0.795 最多混淆 B H 8 总秒 110.7 显存 1.46 预测分布 [23, 9, 17, 28, 18, 14, 16, 35]
+dev B-A 7.50 pp, paired bootstrap 95% [3.12, 11.88] pp
+B wins 15 A wins 3 same prediction 137
+first changed indices [7, 22, 23, 27, 38, 54, 66, 68, 73, 76, 86, 87, 88, 97, 110, 112, 121, 132, 137, 141]
+改对 There seems to be a couple of payments listed in the app I know weren't made by me. Is there a possibility someone has access to my card? Can you find out what's going on? E → D 真值 D
+改错 Money was taken out without my consent, E → H 真值 E
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_mix_11 dev Acc 80.00% F1 79.53%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+Thu Dec 17 12:45:19 2026 启动 t8_s06_1024_hard_11
+t8_s06_1024_hard_11 正确 139 F1 0.864 最多混淆 G H 9 总秒 103.8 显存 1.46 预测分布 [23, 22, 18, 22, 20, 18, 10, 27]
+dev B-A 74.38 pp, paired bootstrap 95% [69.38, 78.75] pp
+B wins 121 A wins 2 same prediction 27
+first changed indices [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+改对 Why was I charged for getting cash? H → B 真值 B
+改错 Why am I having trouble withdrawing cash? H → B 真值 H
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_1024_hard_11 dev Acc 86.88% F1 86.43%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_mix_11 dev Acc 80.00% F1 79.53%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+Thu Dec 17 12:47:15 2026 启动 t8_s06_1024_soft_11
+t8_s06_1024_soft_11 正确 137 F1 0.849 最多混淆 G H 9 总秒 104.9 显存 1.46 预测分布 [22, 20, 18, 19, 19, 24, 9, 29]
+dev B-A -1.25 pp, paired bootstrap 95% [-5.00, 3.12] pp
+B wins 5 A wins 7 same prediction 147
+first changed indices [8, 35, 44, 81, 112, 127, 137, 144, 146, 148, 155, 158, 159]
+改对 The ATM didn't give me the full requested amount H → G 真值 G
+改错 I did not charge my account for that transaction.  That's an error. D → F 真值 D
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_1024_hard_11 dev Acc 86.88% F1 86.43%
+t8_s06_1024_soft_11 dev Acc 85.62% F1 84.95%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_mix_11 dev Acc 80.00% F1 79.53%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+Thu Dec 17 12:49:09 2026 启动 t8_s06_1024_mix_11
+t8_s06_1024_mix_11 正确 139 F1 0.857 最多混淆 G H 11 总秒 112.4 显存 1.46 预测分布 [22, 20, 18, 25, 19, 18, 7, 31]
+dev B-A 0.00 pp, paired bootstrap 95% [-3.12, 3.12] pp
+B wins 4 A wins 4 same prediction 152
+first changed indices [49, 81, 112, 127, 137, 144, 155, 159]
+改对 Why am I having trouble withdrawing cash? B → H 真值 H
+改错 Help, your app is showing a larger WD than I actually did earlier at an ATM. G → H 真值 G
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_1024_hard_11 dev Acc 86.88% F1 86.43%
+t8_s06_1024_mix_11 dev Acc 86.88% F1 85.73%
+t8_s06_1024_soft_11 dev Acc 85.62% F1 84.95%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_mix_11 dev Acc 80.00% F1 79.53%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+Thu Dec 17 12:51:11 2026 启动 t4_s06_256_hard_11
+t4_s06_256_hard_11 正确 111 F1 0.674 最多混淆 G H 19 总秒 105.2 显存 1.46 预测分布 [16, 18, 18, 28, 18, 12, 2, 48]
+dev B-A -8.75 pp, paired bootstrap 95% [-14.37, -3.12] pp
+B wins 11 A wins 25 same prediction 112
+first changed indices [2, 3, 8, 10, 11, 12, 13, 15, 23, 25, 32, 35, 44, 45, 47, 49, 51, 52, 54, 55]
+改对 I did not charge my account for that transaction.  That's an error. E → D 真值 D
+改错 There is a debit paymet that I don't recognize. F → D 真值 F
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t4_s06_256_hard_11 dev Acc 69.38% F1 67.43%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_1024_hard_11 dev Acc 86.88% F1 86.43%
+t8_s06_1024_mix_11 dev Acc 86.88% F1 85.73%
+t8_s06_1024_soft_11 dev Acc 85.62% F1 84.95%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_mix_11 dev Acc 80.00% F1 79.53%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+Thu Dec 17 12:53:07 2026 启动 t4_s17_256_hard_11
+t4_s17_256_hard_11 正确 114 F1 0.697 最多混淆 G H 18 总秒 133.3 显存 3.87 预测分布 [17, 17, 19, 32, 13, 11, 2, 49]
+dev B-A 1.88 pp, paired bootstrap 95% [-3.12, 6.88] pp
+B wins 10 A wins 7 same prediction 142
+first changed indices [5, 10, 22, 30, 52, 69, 77, 90, 97, 98, 104, 112, 119, 126, 138, 141, 142, 145]
+改对 I tried to transfer money to a receiver and they didn't get the right amount. What is going on and who do I contact to help me? G → C 真值 C
+改错 There are automatic debits on my account that I did not make. F → D 真值 F
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t4_s06_256_hard_11 dev Acc 69.38% F1 67.43%
+t4_s17_256_hard_11 dev Acc 71.25% F1 69.74%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_1024_hard_11 dev Acc 86.88% F1 86.43%
+t8_s06_1024_mix_11 dev Acc 86.88% F1 85.73%
+t8_s06_1024_soft_11 dev Acc 85.62% F1 84.95%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_mix_11 dev Acc 80.00% F1 79.53%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+Thu Dec 17 12:55:31 2026 启动 t8_s17_256_hard_11
+t8_s17_256_hard_11 正确 121 F1 0.753 最多混淆 B E 7 总秒 122.5 显存 3.87 预测分布 [20, 8, 15, 21, 31, 22, 13, 30]
+dev B-A 4.38 pp, paired bootstrap 95% [-1.88, 10.63] pp
+B wins 23 A wins 16 same prediction 113
+first changed indices [2, 3, 6, 8, 10, 11, 12, 15, 23, 25, 29, 30, 32, 38, 42, 44, 47, 49, 51, 54]
+改对 There is a debit paymet that I don't recognize. D → F 真值 F
+改错 I made a transfer and the person I transferred the money to didn't receive the right amount? Why did this happen and how do I get the rest of the money to them? C → F 真值 C
+pilot_t8_s06_256_hard_11 dev Acc 13.75% F1 5.08%
+pilot_t8_s17_256_hard_11 dev Acc 49.38% F1 46.44%
+ref_s06_256_gold_11 dev Acc 88.12% F1 88.35%
+s06 dev Acc 12.50% F1 2.78%
+s17 dev Acc 37.50% F1 34.09%
+t4 dev Acc 68.75% F1 67.08%
+t4_s06_256_hard_11 dev Acc 69.38% F1 67.43%
+t4_s17_256_hard_11 dev Acc 71.25% F1 69.74%
+t8 dev Acc 85.62% F1 85.61%
+t8_s06_1024_hard_11 dev Acc 86.88% F1 86.43%
+t8_s06_1024_mix_11 dev Acc 86.88% F1 85.73%
+t8_s06_1024_soft_11 dev Acc 85.62% F1 84.95%
+t8_s06_256_hard_11 dev Acc 78.12% F1 78.28%
+t8_s06_256_mix_11 dev Acc 80.62% F1 80.56%
+t8_s06_256_soft_11 dev Acc 82.50% F1 82.54%
+t8_s06_64_hard_11 dev Acc 72.50% F1 71.78%
+t8_s06_64_mix_11 dev Acc 80.00% F1 79.53%
+t8_s06_64_soft_11 dev Acc 83.75% F1 83.70%
+t8_s17_256_hard_11 dev Acc 75.62% F1 75.32%

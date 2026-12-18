@@ -1,0 +1,128 @@
+{
+  "mode": "train",
+  "model": "Qwen/Qwen3-0.6B",
+  "out": "runs/ref_s06_256_gold_11",
+  "teacher": null,
+  "adapter": null,
+  "quant": false,
+  "kind": "gold",
+  "n": 256,
+  "steps": 64,
+  "seed": 11,
+  "micro": 2,
+  "eval_bs": 4,
+  "smoke": false,
+  "no_checkpoint": false,
+  "cpu": false,
+  "device": "cuda",
+  "sha": "2d107746c08940c20cc2fa5cf24ab845630cd2c5c711e732731e7c65400c1712",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "free_start_GiB": 10.9794921875,
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "load_seconds": 0.6457775279995985,
+  "train_seconds": 107.85694829100248,
+  "step_median_s": 1.6007954130000144,
+  "actual_steps": 64,
+  "dev": {
+    "acc": 0.88125,
+    "macro_f1": 0.8835012852302646,
+    "counts": [
+      21,
+      18,
+      17,
+      24,
+      28,
+      16,
+      20,
+      16
+    ],
+    "confusion": [
+      [
+        19,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        17,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        17,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        19,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        1,
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        19,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        16
+      ]
+    ]
+  },
+  "eval_seconds": 2.3090268330015533,
+  "eval_ms_per_example": 14.431417706259708,
+  "peak_allocated_GiB": 1.4005260467529297,
+  "peak_reserved_GiB": 1.458984375,
+  "total_seconds": 111.93793129199912
+}

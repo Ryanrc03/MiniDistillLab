@@ -1,0 +1,30 @@
+2026-12-18T00:59:09-06:00 train e1_gen
+e1_gen {'step': 1, 'seconds': 2.304625422002573, 'tokens': 183, 'loss': 1.4989343285560608, 'norm': 11.113327980041504}
+e1_gen {'step': 8, 'seconds': 1.5496056789997965, 'tokens': 177, 'loss': 0.059046181762823835, 'norm': 0.9931426644325256}
+e1_gen {'step': 16, 'seconds': 1.4612142689984466, 'tokens': 186, 'loss': 0.10276056147995405, 'norm': 2.1801421642303467}
+e1_gen {'step': 24, 'seconds': 1.5514932490004867, 'tokens': 182, 'loss': 0.08554627071862342, 'norm': 1.5700563192367554}
+e1_gen {'step': 32, 'seconds': 1.680376084997988, 'tokens': 178, 'loss': 0.058211202383972704, 'norm': 1.4786624908447266}
+e1_gen {'step': 40, 'seconds': 1.6244272460025968, 'tokens': 187, 'loss': 0.04082628356991336, 'norm': 0.998801589012146}
+e1_gen {'step': 48, 'seconds': 1.6318494049992296, 'tokens': 173, 'loss': 0.0491434919385938, 'norm': 1.2346328496932983}
+e1_gen {'step': 56, 'seconds': 1.4971049429987033, 'tokens': 171, 'loss': 0.024598012794740498, 'norm': 0.6895861029624939}
+e1_gen {'step': 64, 'seconds': 1.4675664950009377, 'tokens': 193, 'loss': 0.07458631549434358, 'norm': 1.5244325399398804}
+/home/rc/.venvs/minidistilllab/lib/python3.12/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-0.6B - will assume that the vocabulary was not modified.
+  warnings.warn(
+2026-12-18T01:01:01-06:00 predict e1_gen dev
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+e1_gen dev 160 160 135
+2026-12-18T01:01:28-06:00 train e4
+e4 {'step': 1, 'seconds': 2.316898173001391, 'tokens': 475, 'loss': 0.39841456338763237, 'norm': 3.3775858879089355}
+e4 {'step': 8, 'seconds': 1.8506190789994434, 'tokens': 468, 'loss': 0.056662423885427415, 'norm': 0.937811017036438}
+e4 {'step': 16, 'seconds': 1.4750194430016563, 'tokens': 420, 'loss': 0.09768544288817793, 'norm': 0.7096359729766846}
+e4 {'step': 24, 'seconds': 1.5972277829969244, 'tokens': 477, 'loss': 0.058920919080264866, 'norm': 0.36479267477989197}
+e4 {'step': 32, 'seconds': 1.5718345519999275, 'tokens': 449, 'loss': 0.08361763739958405, 'norm': 0.5135721564292908}
+e4 {'step': 40, 'seconds': 1.6723921249977138, 'tokens': 501, 'loss': 0.07099510176340118, 'norm': 0.570793092250824}
+e4 {'step': 48, 'seconds': 1.661987269999372, 'tokens': 551, 'loss': 0.09593256044900045, 'norm': 0.8390524983406067}
+e4 {'step': 56, 'seconds': 1.6115097869987949, 'tokens': 518, 'loss': 0.047396328183822334, 'norm': 0.626478374004364}
+e4 {'step': 64, 'seconds': 1.6263837770020473, 'tokens': 543, 'loss': 0.029586880700662732, 'norm': 0.4537404179573059}
+/home/rc/.venvs/minidistilllab/lib/python3.12/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-0.6B - will assume that the vocabulary was not modified.
+  warnings.warn(
+2026-12-18T01:03:27-06:00 predict e4 dev
+You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+e4 dev 160 160 128

@@ -1,0 +1,17 @@
+{
+  "mode": "cache",
+  "source": "generate_greedy_text",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "sha": "2d107746c08940c20cc2fa5cf24ab845630cd2c5c711e732731e7c65400c1712",
+  "smoke": false,
+  "quant": true,
+  "eval_bs": 4,
+  "queries": 256,
+  "batches": 64,
+  "input_tokens": 30402,
+  "output_tokens": 256,
+  "load_seconds": 315.1525531320003,
+  "label_seconds": 30.794732290996762,
+  "peak_reserved_GiB": 6.23046875
+}

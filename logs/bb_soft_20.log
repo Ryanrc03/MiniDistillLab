@@ -1,0 +1,13 @@
+trainable params: 1,146,880 || all params: 597,196,800 || trainable%: 0.1920
+step 1 loss 9.1615 seconds 2.602
+step 8 loss 7.0585 seconds 1.545
+step 16 loss 3.7829 seconds 1.422
+step 24 loss 3.6908 seconds 1.445
+step 32 loss 1.6135 seconds 1.567
+step 40 loss 0.6222 seconds 1.65
+step 48 loss 2.8984 seconds 1.613
+step 56 loss 0.7702 seconds 1.525
+step 64 loss 1.4777 seconds 1.526
+/home/rc/.venvs/minidistilllab/lib/python3.12/site-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in Qwen/Qwen3-0.6B - will assume that the vocabulary was not modified.
+  warnings.warn(
+{"mode": "train", "model": "Qwen/Qwen3-0.6B", "out": "runs_blackbox/bb_soft_20", "teacher": "runs_blackbox/sampling/k20", "adapter": null, "quant": false, "kind": "bb_soft", "n": 256, "steps": 64, "seed": 11, "micro": 2, "eval_bs": 4, "smoke": false, "no_checkpoint": false, "cpu": false, "device": "cuda", "sha": "2d107746c08940c20cc2fa5cf24ab845630cd2c5c711e732731e7c65400c1712", "torch": "2.8.0+cu128", "gpu": "NVIDIA GeForce RTX 3060", "free_start_GiB": 10.9794921875, "revision": "c1899de289a04d12100db370d81485cdf75e47ca", "load_seconds": 0.7730139619961847, "teacher_model": "Qwen/Qwen3-8B", "k": 20, "train_seconds": 102.06299304503045, "step_median_s": 1.5544710699978168, "actual_steps": 64, "dev": {"acc": 0.825, "macro_f1": 0.8249253998821044, "counts": [22, 15, 17, 16, 25, 23, 15, 27], "confusion": [[20, 0, 0, 0, 0, 0, 0, 0], [0, 15, 0, 0, 2, 0, 0, 3], [2, 0, 17, 0, 0, 0, 1, 0], [0, 0, 0, 13, 0, 7, 0, 0], [0, 0, 0, 1, 18, 1, 0, 0], [0, 0, 0, 2, 3, 15, 0, 0], [0, 0, 0, 0, 2, 0, 14, 4], [0, 0, 0, 0, 0, 0, 0, 20]]}, "eval_seconds": 2.2639173709976603, "eval_ms_per_example": 14.149483568735377, "peak_allocated_GiB": 1.4005260467529297, "peak_reserved_GiB": 1.458984375, "total_seconds": 106.1504332849945}

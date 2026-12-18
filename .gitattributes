@@ -1,0 +1,4 @@
+# Preserve frozen experiment hashes across Windows and WSL.
+* -text
+*.safetensors binary
+*.npy binary
